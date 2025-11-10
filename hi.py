@@ -49,30 +49,30 @@ class Calculator:
         
         # Button layout: (text, row, col, color, command)
         buttons = [
-            ('C', 0, 0, '#d4a574', self.clear),
-            ('⌫', 0, 1, '#d4a574', self.backspace),
-            ('%', 0, 2, '#d4a574', lambda: self.operation('%')),
-            ('÷', 0, 3, '#ff9500', lambda: self.operation('/')),
+            ('C', 0, 0, '#5eb3f6', self.clear),
+            ('⌫', 0, 1, '#5eb3f6', self.backspace),
+            ('%', 0, 2, '#5eb3f6', lambda: self.operation('%')),
+            ('÷', 0, 3, '#007aff', lambda: self.operation('/')),
             
             ('7', 1, 0, '#505050', lambda: self.append_number('7')),
             ('8', 1, 1, '#505050', lambda: self.append_number('8')),
             ('9', 1, 2, '#505050', lambda: self.append_number('9')),
-            ('×', 1, 3, '#ff9500', lambda: self.operation('*')),
+            ('×', 1, 3, '#007aff', lambda: self.operation('*')),
             
             ('4', 2, 0, '#505050', lambda: self.append_number('4')),
             ('5', 2, 1, '#505050', lambda: self.append_number('5')),
             ('6', 2, 2, '#505050', lambda: self.append_number('6')),
-            ('-', 2, 3, '#ff9500', lambda: self.operation('-')),
+            ('-', 2, 3, '#007aff', lambda: self.operation('-')),
             
             ('1', 3, 0, '#505050', lambda: self.append_number('1')),
             ('2', 3, 1, '#505050', lambda: self.append_number('2')),
             ('3', 3, 2, '#505050', lambda: self.append_number('3')),
-            ('+', 3, 3, '#ff9500', lambda: self.operation('+')),
+            ('+', 3, 3, '#007aff', lambda: self.operation('+')),
             
             ('±', 4, 0, '#505050', self.toggle_sign),
             ('0', 4, 1, '#505050', lambda: self.append_number('0')),
             ('.', 4, 2, '#505050', self.append_decimal),
-            ('=', 4, 3, '#ff9500', self.calculate),
+            ('=', 4, 3, '#007aff', self.calculate),
         ]
         
         # Create buttons
@@ -106,10 +106,10 @@ class Calculator:
         """Lighten a hex color for hover effect"""
         if color == '#505050':
             return '#606060'
-        elif color == '#ff9500':
-            return '#ffaa00'
-        elif color == '#d4a574':
-            return '#e4b584'
+        elif color == '#007aff':
+            return '#1a8bff'
+        elif color == '#5eb3f6':
+            return '#7dc4f7'
         return color
     
     def update_display(self, value):
